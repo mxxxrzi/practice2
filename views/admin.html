@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Админ-панель</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a class="brand" href="/">Психо-игры</a>
+            <nav class="nav" id="nav"></nav>
+        </div>
+    </header>
+    <main class="container">
+        <h1>Админ-панель</h1>
+        <p class="hint">Выберите игру, измените нужные тексты и нажмите «Сохранить». Изменения сразу появятся в игре.</p>
+
+        <div class="tabs" id="tabs">
+            <button class="tab active" type="button" data-game="game3">Цвет профессии</button>
+            <button class="tab" type="button" data-game="game4">Собери аватар</button>
+        </div>
+
+        <div id="editor"></div>
+
+        <div class="savebar">
+            <span id="status" class="hint"></span>
+            <a class="btn btn-light" id="openGame" href="/game/game3" target="_blank">Открыть игру</a>
+            <button class="btn" id="saveButton" type="button">Сохранить</button>
+        </div>
+    </main>
+    <script src="/js/common.js"></script>
+    <script src="/js/admin.js"></script>
+</body>
+</html>

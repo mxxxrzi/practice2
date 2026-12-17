@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Цвет профессии</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a class="brand" href="/">Психо-игры</a>
+            <nav class="nav" id="nav"></nav>
+        </div>
+    </header>
+    <main class="container">
+        <!-- один вопрос с выбором цвета, результат это описание выбранного цвета -->
+        <div class="card" data-game="game3">
+
+            <div class="intro">
+                <h1 data-edit="title" data-group="Начало игры" data-label="Название игры">Цвет профессии</h1>
+                <p data-edit="intro" data-group="Начало игры" data-label="Вступительный текст">Если бы ваша идеальная работа была цветом, то каким? Выберите один оттенок (можно даже представить оттенок).</p>
+                <div class="row"><button class="btn" type="button" data-start>Начать</button></div>
+            </div>
+
+            <div class="step">
+                <div class="progress"></div>
+                <h2 data-edit="q1" data-group="Вопрос" data-label="Текст вопроса">Каким цветом была бы ваша идеальная работа?</h2>
+                <div class="options">
+                    <button class="option" type="button" data-result="A" data-edit="oa" data-group="Вопрос" data-label="Вариант A: название цвета">Красный / Оранжевый</button>
+                    <button class="option" type="button" data-result="B" data-edit="ob" data-group="Вопрос" data-label="Вариант B: название цвета">Синий / Голубой</button>
+                    <button class="option" type="button" data-result="C" data-edit="oc" data-group="Вопрос" data-label="Вариант C: название цвета">Зелёный</button>
+                    <button class="option" type="button" data-result="D" data-edit="od" data-group="Вопрос" data-label="Вариант D: название цвета">Фиолетовый</button>
+                    <button class="option" type="button" data-result="E" data-edit="oe" data-group="Вопрос" data-label="Вариант E: название цвета">Чёрный / Серый / Белый</button>
+                </div>
+            </div>
+
+            <!-- результат A -->
+            <div class="result" data-result="A">
+                <h2 class="result-title" data-edit="ra_title" data-group="Результат A" data-label="Название">Красный / Оранжевый</h2>
+                <p data-edit="ra_text" data-group="Результат A" data-label="Описание">Энергия, драйв, конкуренция, спорт, продажи.</p>
+                <p class="hint" data-edit="ra_info" data-group="Результат A" data-label="Что это даст">Что это даст: цвет отражает температуру работы. «Горячие» цвета — активное общение и риск.</p>
+                <div class="row">
+                    <button class="btn" type="button" data-restart>Пройти ещё раз</button>
+                    <a class="btn btn-light" href="/">К списку игр</a>
+                </div>
+            </div>
+
+            <!-- результат B -->
+            <div class="result" data-result="B">
+                <h2 class="result-title" data-edit="rb_title" data-group="Результат B" data-label="Название">Синий / Голубой</h2>
+                <p data-edit="rb_text" data-group="Результат B" data-label="Описание">Логика, технологии, спокойствие, код, медицина, финансы.</p>
+                <p class="hint" data-edit="rb_info" data-group="Результат B" data-label="Что это даст">Что это даст: цвет отражает температуру работы. «Холодные» цвета — аналитика и глубина.</p>
+                <div class="row">
+                    <button class="btn" type="button" data-restart>Пройти ещё раз</button>
+                    <a class="btn btn-light" href="/">К списку игр</a>
+                </div>
+            </div>
+
+            <!-- результат C -->
+            <div class="result" data-result="C">
+                <h2 class="result-title" data-edit="rc_title" data-group="Результат C" data-label="Название">Зелёный</h2>
+                <p data-edit="rc_text" data-group="Результат C" data-label="Описание">Рост, природа, обучение, экология, здоровье, развитие людей.</p>
+                <p class="hint" data-edit="rc_info" data-group="Результат C" data-label="Что это даст">Что это даст: цвет отражает температуру работы. «Зелёные» цвета — помощь и развитие.</p>
+                <div class="row">
+                    <button class="btn" type="button" data-restart>Пройти ещё раз</button>
+                    <a class="btn btn-light" href="/">К списку игр</a>
+                </div>
+            </div>
+
+            <!-- результат D -->
+            <div class="result" data-result="D">
+                <h2 class="result-title" data-edit="rd_title" data-group="Результат D" data-label="Название">Фиолетовый</h2>
+                <p data-edit="rd_text" data-group="Результат D" data-label="Описание">Творчество, магия, дизайн, психология, искусство, мистика.</p>
+                <p class="hint" data-edit="rd_info" data-group="Результат D" data-label="Что это даст">Что это даст: цвет отражает температуру работы. «Фиолетовые» цвета — креатив и интуиция.</p>
+                <div class="row">
+                    <button class="btn" type="button" data-restart>Пройти ещё раз</button>
+                    <a class="btn btn-light" href="/">К списку игр</a>
+                </div>
+            </div>
+
+            <!-- результат E -->
+            <div class="result" data-result="E">
+                <h2 class="result-title" data-edit="re_title" data-group="Результат E" data-label="Название">Чёрный / Серый / Белый</h2>
+                <p data-edit="re_text" data-group="Результат E" data-label="Описание">Стиль, минимализм, чёткость, право, архитектура, администрирование.</p>
+                <div class="row">
+                    <button class="btn" type="button" data-restart>Пройти ещё раз</button>
+                    <a class="btn btn-light" href="/">К списку игр</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <script src="/js/common.js"></script>
+    <script src="/js/game.js"></script>
+</body>
+</html>
