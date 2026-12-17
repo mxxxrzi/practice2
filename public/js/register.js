@@ -16,7 +16,7 @@ form.addEventListener('submit', async (event) => {
         errorBox.textContent = 'Пароли не совпадают';
         return;
     }
-
+ 
     try {
         await api('/api/register', {
             method: 'POST',

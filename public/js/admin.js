@@ -117,3 +117,4 @@ window.addEventListener('beforeunload', (event) => {
 });
 
 loadGame(currentGame);
+ 

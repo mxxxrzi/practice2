@@ -6,7 +6,7 @@ async function api(url, options) {
         throw new Error(data.error || 'Что-то пошло не так. Попробуйте позже.');
     }
     return data;
-}
+} 
 
 //меню в шапке, на главной странице гостю кнопки входа не показываем
 async function initNav(showGuestLinks = true) {

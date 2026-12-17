@@ -17,3 +17,4 @@ CREATE TABLE IF NOT EXISTS game_texts (
 
 -- администратор:
 -- UPDATE users SET role = 'admin' WHERE email = 'ваш@email.ru';
+ 

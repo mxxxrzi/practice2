@@ -8,7 +8,7 @@ const results = root.querySelectorAll('.result');
 const listMode = root.dataset.mode === 'list';
 const stepWord = root.dataset.stepLabel || 'Вопрос';
 let current = 0;
-let counts = {};
+let counts = {}; 
 let chosen = [];
 
 //подставляем тексты, которые изменил администратор

@@ -165,7 +165,7 @@ app.put('/api/admin/texts/:game', checkAdmin, (req, res) => {
             return res.status(500).json({ error: 'Ошибка базы данных' });
         }
         res.json({ ok: true });
-    });
+    }); 
 });
 
 app.listen(PORT, () => {
