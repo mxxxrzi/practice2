@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>🦸 Собери аватар</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a class="brand" href="/">🎮 Психо-игры</a>
+            <nav class="nav" id="nav"></nav>
+        </div>
+    </header>
+    <main class="container">
+        <!-- режим list: в конце показываются описания всех выбранных предметов, у варианта data-id, у описания data-for -->
+        <div class="card" data-game="game4" data-mode="list" data-step-label="Шаг">
+
+            <div class="intro">
+                <h1 data-edit="title" data-group="Начало игры" data-label="Название игры">🦸 Собери аватар</h1>
+                <p data-edit="intro" data-group="Начало игры" data-label="Вступительный текст">Представьте себя героем профессионального комикса или игры. Чтобы стать успешным в своём деле, вам нужно собрать экипировку. Пройдите по четырём шагам и выберите по одному варианту в каждом пункте. Выбирайте то, что откликается вам интуитивно прямо сейчас, а не то, что «престижно» или «правильно».</p>
+                <div class="row"><button class="btn" type="button" data-start>🚀 Начать</button></div>
+            </div>
+
+            <!-- шаг 1 -->
+            <div class="step">
+                <div class="progress"></div>
+                <h2 data-edit="s1_title" data-group="Шаг 1. Голова" data-label="Заголовок шага">🧠 Шаг 1. ГОЛОВА (ваш тип мышления и фокус внимания)</h2>
+                <p class="hint" data-edit="s1_q" data-group="Шаг 1. Голова" data-label="Вопрос">🤔 Что у вас на голове? Как вы смотрите на мир?</p>
+                <div class="options">
+                    <button class="option" type="button" data-id="h1" data-edit="h1" data-group="Шаг 1. Голова" data-label="Предмет 1: название">🪖 Шлем викинга</button>
+                    <button class="option" type="button" data-id="h2" data-edit="h2" data-group="Шаг 1. Голова" data-label="Предмет 2: название">👑 Корона</button>
+                    <button class="option" type="button" data-id="h3" data-edit="h3" data-group="Шаг 1. Голова" data-label="Предмет 3: название">🔭 Бинокль</button>
+                    <button class="option" type="button" data-id="h4" data-edit="h4" data-group="Шаг 1. Голова" data-label="Предмет 4: название">🎨 Берет художника</button>
+                </div>
+            </div>
+
+            <!-- шаг 2 -->
+            <div class="step">
+                <div class="progress"></div>
+                <h2 data-edit="s2_title" data-group="Шаг 2. Руки" data-label="Заголовок шага">💪 Шаг 2. РУКИ (ваш главный инструмент действия)</h2>
+                <p class="hint" data-edit="s2_q" data-group="Шаг 2. Руки" data-label="Вопрос">🛠️ Чем вы «работаете» в мире? Что вы делаете лучше всего?</p>
+                <div class="options">
+                    <button class="option" type="button" data-id="a1" data-edit="a1" data-group="Шаг 2. Руки" data-label="Предмет 1: название">🩺 Скальпель</button>
+                    <button class="option" type="button" data-id="a2" data-edit="a2" data-group="Шаг 2. Руки" data-label="Предмет 2: название">🔨 Молот</button>
+                    <button class="option" type="button" data-id="a3" data-edit="a3" data-group="Шаг 2. Руки" data-label="Предмет 3: название">🎤 Микрофон</button>
+                    <button class="option" type="button" data-id="a4" data-edit="a4" data-group="Шаг 2. Руки" data-label="Предмет 4: название">🕹️ Джойстик</button>
+                </div>
+            </div>
+
+            <!-- шаг 3 -->
+            <div class="step">
+                <div class="progress"></div>
+                <h2 data-edit="s3_title" data-group="Шаг 3. Плащ" data-label="Заголовок шага">🦸 Шаг 3. ПЛАЩ (ваша идеальная рабочая атмосфера)</h2>
+                <p class="hint" data-edit="s3_q" data-group="Шаг 3. Плащ" data-label="Вопрос">🌍 В какой среде вы чувствуете себя максимально комфортно и эффективно?</p>
+                <div class="options">
+                    <button class="option" type="button" data-id="c1" data-edit="c1" data-group="Шаг 3. Плащ" data-label="Предмет 1: название">🫥 Плащ-невидимка</button>
+                    <button class="option" type="button" data-id="c2" data-edit="c2" data-group="Шаг 3. Плащ" data-label="Предмет 2: название">🦸 Яркий плащ супергероя</button>
+                    <button class="option" type="button" data-id="c3" data-edit="c3" data-group="Шаг 3. Плащ" data-label="Предмет 3: название">🏕️ Походный плащ</button>
+                    <button class="option" type="button" data-id="c4" data-edit="c4" data-group="Шаг 3. Плащ" data-label="Предмет 4: название">🥼 Халат учёного</button>
+                </div>
+            </div>
+
+            <!-- шаг 4 -->
+            <div class="step">
+                <div class="progress"></div>
+                <h2 data-edit="s4_title" data-group="Шаг 4. Транспорт" data-label="Заголовок шага">🚀 Шаг 4. ТРАНСПОРТ (ваш темп и масштаб целей)</h2>
+                <p class="hint" data-edit="s4_q" data-group="Шаг 4. Транспорт" data-label="Вопрос">🎯 Как вы движетесь к цели? Какой у вас размах?</p>
+                <div class="options">
+                    <button class="option" type="button" data-id="t1" data-edit="t1" data-group="Шаг 4. Транспорт" data-label="Предмет 1: название">🚀 Ракета</button>
+                    <button class="option" type="button" data-id="t2" data-edit="t2" data-group="Шаг 4. Транспорт" data-label="Предмет 2: название">🚚 Тяжёлый грузовик</button>
+                    <button class="option" type="button" data-id="t3" data-edit="t3" data-group="Шаг 4. Транспорт" data-label="Предмет 3: название">🚲 Велосипед</button>
+                    <button class="option" type="button" data-id="t4" data-edit="t4" data-group="Шаг 4. Транспорт" data-label="Предмет 4: название">🛸 Космический корабль</button>
+                </div>
+            </div>
+
+            <!-- результат -->
+            <div class="result">
+                <h2 class="result-title" data-edit="r_title" data-group="Итог игры" data-label="Заголовок">🎉 Ваш аватар собран!</h2>
+                <p data-edit="r_intro" data-group="Итог игры" data-label="Вступление к расшифровке">🔍 Вот расшифровка выбранных вами предметов.</p>
+                <div class="meaning hidden" data-for="h1">
+                    <h3 class="meaning-title" data-part="Голова"></h3>
+                    <p data-edit="h1_text" data-group="Шаг 1. Голова" data-label="Предмет 1: расшифровка">Вы любите риск, вызов, конкуренцию. Вам нравится прорываться сквозь препятствия, быть первым, действовать решительно.</p>
+                </div>
+                <div class="meaning hidden" data-for="h2">
+                    <h3 class="meaning-title" data-part="Голова"></h3>
+                    <p data-edit="h2_text" data-group="Шаг 1. Голова" data-label="Предмет 2: расшифровка">Вы любите управлять, брать ответственность, вести за собой людей. Вам важно влияние, статус и стратегическое видение.</p>
+                </div>
+                <div class="meaning hidden" data-for="h3">
+                    <h3 class="meaning-title" data-part="Голова"></h3>
+                    <p data-edit="h3_text" data-group="Шаг 1. Голова" data-label="Предмет 3: расшифровка">Вы любите анализировать, искать закономерности, смотреть вдаль, планировать. Вам важны точность, данные и дальновидность.</p>
+                </div>
+                <div class="meaning hidden" data-for="h4">
+                    <h3 class="meaning-title" data-part="Голова"></h3>
+                    <p data-edit="h4_text" data-group="Шаг 1. Голова" data-label="Предмет 4: расшифровка">Вы любите творить, генерировать идеи, видеть красоту и смыслы. Вам важны самовыражение, креатив и нестандартный подход.</p>
+                </div>
+                <div class="meaning hidden" data-for="a1">
+                    <h3 class="meaning-title" data-part="Руки"></h3>
+                    <p data-edit="a1_text" data-group="Шаг 2. Руки" data-label="Предмет 1: расшифровка">Вы работаете с высокой точностью, вниманием к деталям. Вы «лечите», исправляете ошибки, проводите тонкие операции (в коде, в тексте, в организме).</p>
+                </div>
+                <div class="meaning hidden" data-for="a2">
+                    <h3 class="meaning-title" data-part="Руки"></h3>
+                    <p data-edit="a2_text" data-group="Шаг 2. Руки" data-label="Предмет 2: расшифровка">Вы созидаете, строите, создаёте материальные объекты или мощные системы. Вы любите видеть осязаемый результат своего труда.</p>
+                </div>
+                <div class="meaning hidden" data-for="a3">
+                    <h3 class="meaning-title" data-part="Руки"></h3>
+                    <p data-edit="a3_text" data-group="Шаг 2. Руки" data-label="Предмет 3: расшифровка">Вы работаете со словом, голосом, аудиторией. Вы убеждаете, обучаете, развлекаете, договариваетесь, вдохновляете.</p>
+                </div>
+                <div class="meaning hidden" data-for="a4">
+                    <h3 class="meaning-title" data-part="Руки"></h3>
+                    <p data-edit="a4_text" data-group="Шаг 2. Руки" data-label="Предмет 4: расшифровка">Вы управляете процессами, механизмами, программами. Вы любите контролировать системы, настраивать их и направлять.</p>
+                </div>
+                <div class="meaning hidden" data-for="c1">
+                    <h3 class="meaning-title" data-part="Плащ"></h3>
+                    <p data-edit="c1_text" data-group="Шаг 3. Плащ" data-label="Предмет 1: расшифровка">Вы предпочитаете работать в тени, погружаясь в задачу (код, текст, исследование) без постоянного общения. Вам важно сосредоточиться, без лишнего шума.</p>
+                </div>
+                <div class="meaning hidden" data-for="c2">
+                    <h3 class="meaning-title" data-part="Плащ"></h3>
+                    <p data-edit="c2_text" data-group="Шаг 3. Плащ" data-label="Предмет 2: расшифровка">Вы любите быть на сцене, в центре внимания. Вам важны признание, публичность, лидерство и возможность влиять на массы.</p>
+                </div>
+                <div class="meaning hidden" data-for="c3">
+                    <h3 class="meaning-title" data-part="Плащ"></h3>
+                    <p data-edit="c3_text" data-group="Шаг 3. Плащ" data-label="Предмет 3: расшифровка">Вы не любите сидеть на одном месте. Вам нужны путешествия, командировки, смена локаций, работа «в полях» или удалённо из любой точки мира.</p>
+                </div>
+                <div class="meaning hidden" data-for="c4">
+                    <h3 class="meaning-title" data-part="Плащ"></h3>
+                    <p data-edit="c4_text" data-group="Шаг 3. Плащ" data-label="Предмет 4: расшифровка">Вы любите лабораторную чистоту, порядок, исследования, эксперименты. Вам важна академическая или профессиональная среда, где ценятся знания.</p>
+                </div>
+                <div class="meaning hidden" data-for="t1">
+                    <h3 class="meaning-title" data-part="Транспорт"></h3>
+                    <p data-edit="t1_text" data-group="Шаг 4. Транспорт" data-label="Предмет 1: расшифровка">Вы любите быстрый старт, динамику, стартапы. Вы готовы к риску ради быстрого роста и масштабирования. «Быстро, высоко, ярко».</p>
+                </div>
+                <div class="meaning hidden" data-for="t2">
+                    <h3 class="meaning-title" data-part="Транспорт"></h3>
+                    <p data-edit="t2_text" data-group="Шаг 4. Транспорт" data-label="Предмет 2: расшифровка">Вы цените надёжность, стабильность, основательность. Вы везёте большой груз ответственности медленно, но верно. Вы строите бизнес «на века».</p>
+                </div>
+                <div class="meaning hidden" data-for="t3">
+                    <h3 class="meaning-title" data-part="Транспорт"></h3>
+                    <p data-edit="t3_text" data-group="Шаг 4. Транспорт" data-label="Предмет 3: расшифровка">Вы любите двигаться в своём темпе, быть экологичным, независимым. Вам важен баланс работы и жизни, отсутствие гонки.</p>
+                </div>
+                <div class="meaning hidden" data-for="t4">
+                    <h3 class="meaning-title" data-part="Транспорт"></h3>
+                    <p data-edit="t4_text" data-group="Шаг 4. Транспорт" data-label="Предмет 4: расшифровка">Вы мыслите глобально. Вам нужны международные проекты, выход на новые рынки, изменение мира, инновации планетарного масштаба.</p>
+                </div>
+                <div class="row">
+                    <button class="btn" type="button" data-restart>🔄 Пройти ещё раз</button>
+                    <a class="btn btn-light" href="/">🎮 К списку игр</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <script src="/js/common.js"></script>
+    <script src="/js/game.js"></script>
+</body>
+</html>
